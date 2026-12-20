@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="zh-CN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>大雄的家 · 作品集 ｜ AI 辅助建模与网页交互漫游</title>
+<meta name="description" content="《大雄的家》作品集：一支 1 分 30 秒的 1080P 短片，和一个能在浏览器里亲自走进去的《哆啦A梦》野比家 3D 漫游。Blender 建模脚本 × Three.js 交互 × 四季天气。">
+<meta name="theme-color" content="#f7f1e5">
+<meta property="og:type" content="website">
+<meta property="og:title" content="大雄的家 · 作品集 ｜ AI 辅助建模与网页交互漫游">
+<meta property="og:description" content="从街边推开红门，沿楼梯找到二楼书桌，再打开窗听一场夜雨。观看作品影片，或直接进入 3D 野比家。">
+<meta property="og:url" content="https://zyzbigdiaozero.github.io/nobi-home-portfolio/">
+<meta property="og:image" content="https://zyzbigdiaozero.github.io/nobi-home-portfolio/assets/img/cover.jpg">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+<a class="skip" href="#film">跳到作品影片</a>
+
+<header class="header" id="siteHeader">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="大雄的家 · 回到页首">
+      <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#c8402c"/><path d="M7.5 19.5L20 9l12.5 10.5" fill="none" stroke="#fff5e3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 19v10.5h18V19" fill="none" stroke="#fff5e3" stroke-width="2.4" stroke-linejoin="round"/><rect x="17.4" y="21.6" width="5.6" height="7.9" rx="0.8" fill="#f2b544"/></svg>
+      <span class="brand-text"><strong>大雄的家</strong><em>作品集 2026</em></span>
+    </a>
+    <nav class="nav" aria-label="页面导航">
+      <a href="#film">作品影片</a>
+      <a href="#about">我的工作</a>
+      <a href="#stroll">在线漫游</a>
+    </nav>
+    <a class="header-cta" href="https://zyzbigdiaozero.github.io/nobi-home-four-seasons/" target="_blank" rel="noopener">
+      进入 3D 漫游
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+    </a>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="sun"></span>
+      <span class="ring"></span>
+    </div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>PORTFOLIO 2026 · BLENDER × PYTHON × THREE.JS</p>
+        <div class="hero-title-row">
+          <h1 class="hero-title">大雄的<span class="hl">家</span></h1>
+          <span class="seal" aria-hidden="true">野比</span>
+        </div>
+        <p class="hero-sub">AI 辅助建模<span class="dot">×</span>网页交互漫游</p>
+        <p class="hero-lead">从街边推开那扇红门，沿着楼梯找到二楼的书桌，再打开窗，听一场夜雨。一个可以真正走进去的《哆啦A梦》野比家。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="heroPlay" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg>
+            <span>观看作品视频</span>
+            <span class="btn-meta">01:30</span>
+          </button>
+          <a class="btn btn-ghost" href="https://zyzbigdiaozero.github.io/nobi-home-four-seasons/" target="_blank" rel="noopener">
+            <span>进入大雄的家</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+        <dl class="hero-stats">
+          <div><dd>01:30</dd><dt>影片时长</dt></div>
+          <div><dd>1080P</dd><dt>在线画质</dt></div>
+          <div><dd>08</dd><dt>影片章节</dt></div>
+          <div><dd>四季</dd><dt>实时天气</dt></div>
+        </dl>
+      </div>
+
+      <div class="hero-art">
+        <div class="poster-frame">
+          <img src="assets/img/cover.jpg" width="1920" height="1080" alt="《大雄的家》作品封面：午后的野比家住宅与红色正门" fetchpriority="high">
+          <span class="poster-tag">1080P · 完整版 01:30</span>
+        </div>
+        <span class="poster-stamp" aria-hidden="true">2026<br>作品集</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TICKER ============ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <ul>
+        <li>Blender 建模脚本</li><li>第一人称漫游</li><li>四季天气</li><li>雷电与雨声</li><li>11 组可开合推拉窗</li><li>导览地图</li><li>书桌听雨</li><li>主题曲与环境音</li>
+      </ul>
+      <ul>
+        <li>Blender 建模脚本</li><li>第一人称漫游</li><li>四季天气</li><li>雷电与雨声</li><li>11 组可开合推拉窗</li><li>导览地图</li><li>书桌听雨</li><li>主题曲与环境音</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ============ FILM ============ -->
+  <section class="section section-film" id="film">
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <p class="sec-label"><span>01</span>FILM · 作品影片</p>
+        <h2 class="sec-title">一分三十秒，<br>从街边走到书桌前</h2>
+        <p class="sec-lede">镜头由项目里的脚本逐帧录制：先是午后的街景与建模脚本，再推门进屋、上楼、打开窗，看昼夜与四季在窗外更替。</p>
+      </header>
+
+      <div class="film-grid" data-reveal>
+        <div class="player" id="playerWrap" tabindex="0" aria-label="作品影片播放器">
+          <video id="video" playsinline preload="metadata" poster="assets/img/cover.jpg">
+            你的浏览器不支持 HTML5 视频，请直接下载影片观看。
+          </video>
+          <div class="player-shade" aria-hidden="true"></div>
+
+          <button class="player-big" id="bigPlay" type="button" aria-label="播放影片">
+            <span class="big-btn">
+              <svg id="bigIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg>
+            </span>
+            <span class="big-label" id="bigLabel">播放影片</span>
+          </button>
+
+          <div class="player-badge" id="playerBadge">1080P · 完整版</div>
+          <div class="player-spinner" id="spinner" hidden aria-hidden="true"></div>
+
+          <div class="player-error" id="playerError" hidden>
+            <div>
+              <p class="err-title">影片暂时没能加载出来</p>
+              <p class="err-sub">请检查网络后刷新页面，或直接下载观看。</p>
+              <a class="err-link" id="errLink" href="assets/video/nobi-home-1080p.mp4" download>下载 1080P 影片（约 75 MB）</a>
+            </div>
+          </div>
+
+          <div class="controls" id="controls">
+            <div class="progress" id="progress" role="slider" tabindex="0" aria-label="播放进度" aria-valuemin="0" aria-valuemax="90" aria-valuenow="0" aria-valuetext="00:00 / 01:30">
+              <div class="progress-track">
+                <div class="progress-buffered" id="buffered"></div>
+                <div class="progress-played" id="played"><span class="progress-knob"></span></div>
+                <div class="progress-ticks" id="ticks"></div>
+              </div>
+              <div class="progress-tip" id="tip">00:00</div>
+            </div>
+            <div class="controls-row">
+              <button class="ctl" id="playBtn" type="button" aria-label="播放"></button>
+              <span class="time"><b id="cur">00:00</b><i>/</i><span id="dur">01:30</span></span>
+              <span class="spacer"></span>
+              <button class="ctl ctl-text" id="speedBtn" type="button" aria-label="播放速度" title="播放速度">1×</button>
+              <button class="ctl ctl-text" id="qualBtn" type="button" aria-label="切换画质" title="切换画质">1080P</button>
+              <div class="vol">
+                <button class="ctl" id="muteBtn" type="button" aria-label="静音"></button>
+                <input type="range" id="volRange" min="0" max="1" step="0.01" value="1" aria-label="音量">
+              </div>
+              <button class="ctl" id="fsBtn" type="button" aria-label="全屏"></button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="chapters" aria-label="影片章节">
+          <div class="ch-head"><strong>章节</strong><span>CHAPTERS · 8</span></div>
+          <ol class="chapter-list" id="chapterList"></ol>
+        </aside>
+      </div>
+
+      <p class="film-note" data-reveal>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2"/></svg>
+        <span>1080P 完整版约 75 MB，720P 分享版约 24 MB。影片托管在 GitHub Pages，边下边播；小屏设备默认以 720P 起步，可在播放器右下角随时切换画质、倍速与全屏。</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section section-about" id="about">
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <p class="sec-label"><span>02</span>ABOUT · 作品介绍</p>
+        <h2 class="sec-title">我先提出想法，<br>再和 AI 一起把它建出来</h2>
+      </header>
+
+      <div class="about-grid">
+        <div class="about-story" data-reveal>
+          <p class="drop">我希望观众能从街边走进大雄的家，推开门，沿着楼梯找到二楼书桌，再打开窗听一场夜雨。这是我根据《哆啦A梦》中的住宅和参考视频提出的第一人称网页漫游项目。</p>
+          <p>项目从 Blender 建模开始：用 Python 脚本搭出院子、两层住宅与门前街道，并把模型分层组织；再把这套场景搬进 Three.js 网页，成为可以实时走动的空间。</p>
+          <p>影片里的建模段，用项目中的 Python 脚本和已完成的模型分层展示搭建思路；漫游段则由脚本控制镜头，逐帧录制本地网页场景，并调用已有的交互功能。</p>
+        </div>
+
+        <div class="about-cards">
+          <article class="role-card role-me" data-reveal>
+            <header><h3 class="role-tag">我的工作</h3><span class="role-en">MY PART</span></header>
+            <ul>
+              <li><strong>选题与参考</strong>选定《哆啦A梦》里的野比家，提供参考视频，提出“第一人称网页漫游”的方向。</li>
+              <li><strong>场景与交互需求</strong>提出会客厅过道要能通行、窗户要能开关，并在导览地图里突出“书桌听雨”。</li>
+              <li><strong>体验反馈与迭代</strong>根据实际体验反馈问题、确定迭代方向：比如晚上八点的雨天，从书桌旁要先看到闪电照亮窗外，随后才听到雷声。</li>
+            </ul>
+          </article>
+
+          <article class="role-card role-ai" data-reveal>
+            <header><h3 class="role-tag">AI 的工作</h3><span class="role-en">AI'S PART</span></header>
+            <ul>
+              <li><strong>建模与场景</strong>编写 Blender 脚本，搭建室内外场景、家具陈设，以及天气效果所需的模型与细节。</li>
+              <li><strong>交互与测试</strong>实现并测试 Three.js 网页交互：第一人称移动、物件开关、昼夜光照和天气变化。</li>
+              <li><strong>影片制作</strong>完成镜头编排、画面录制、字幕、配乐与音效；其中雷声由网页中的声音程序生成。</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <blockquote class="pull" data-reveal>
+        <p>我负责提出想法、判断体验；<br>AI 负责把它实现出来。</p>
+        <cite>—— 关于这个项目的分工</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============ STROLL ============ -->
+  <section class="stroll" id="stroll">
+    <div class="wrap">
+      <header class="sec-head sec-head-dark" data-reveal>
+        <p class="sec-label"><span>03</span>LIVE 3D · 在线漫游</p>
+        <h2 class="sec-title">看完了？<br>现在亲自走进去</h2>
+        <p class="sec-lede">《野比家 · 四季漫游》把模型、天空和 Three.js 装进了同一个网页：打开链接就能在浏览器里实时走动，不用下载，也不用登录。</p>
+      </header>
+
+      <div class="stroll-grid">
+        <div class="stroll-main" data-reveal>
+          <ul class="feat-list">
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg></span>
+              <div><strong>四季天气，随时切换</strong><span>晴天、阴天、雨天、下雪；云量、雨量、雪量都能拖动调节。</span></div>
+            </li>
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2.5L5.5 13.5H11l-1 8 8-11.5h-5.5z"/></svg></span>
+              <div><strong>晚上八点的雷雨夜</strong><span>闪电先照亮窗外与屋顶，雷声按距离延迟抵达；站在大雄的书桌旁看得最清楚。</span></div>
+            </li>
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="1.5"/><path d="M12 4v16M4 12h16"/></svg></span>
+              <div><strong>门窗真的能打开</strong><span>11 组双轨推拉窗，加上玄关的气窗与侧窗，走近按 E 就能推开或合上。</span></div>
+            </li>
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8v18.4M3.9 7.4l16.2 9.2M20.1 7.4L3.9 16.6"/></svg></span>
+              <div><strong>雪地会留下脚印</strong><span>走过雪地回头能看到脚印，二十多秒后慢慢淡去。</span></div>
+            </li>
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5l6-2 6 2 6-2v13l-6 2-6-2-6 2z"/><path d="M9 4.5v13M15 6.5v13"/></svg></span>
+              <div><strong>导览地图与书桌听雨</strong><span>按 M 打开地图，点最上面的蓝色卡片，一键坐到书桌前听雨。</span></div>
+            </li>
+            <li>
+              <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5.5l10-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></span>
+              <div><strong>主题曲与环境音</strong><span>2 分 15 秒背景音乐循环播放，还能听到脚步声、门铃、鸟鸣与夜虫。</span></div>
+            </li>
+          </ul>
+
+          <div class="stroll-cta">
+            <a class="btn btn-door" href="https://zyzbigdiaozero.github.io/nobi-home-four-seasons/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h5v18h-5"/><path d="M3 12h11"/><path d="M10 8l4 4-4 4"/></svg>
+              <span>进入大雄的家</span>
+              <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+            <p>将打开 <code>zyzbigdiaozero.github.io/nobi-home-four-seasons</code><br>无需下载或登录 · 桌面端建议使用新版 Chrome / Edge</p>
+          </div>
+
+          <div class="keys" aria-label="操作方式">
+            <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>移动</span>
+            <span><kbd>拖动</kbd>环顾</span>
+            <span><kbd>E</kbd>开关门窗</span>
+            <span><kbd>C</kbd>切换天气</span>
+            <span><kbd>M</kbd>导览地图</span>
+            <span><kbd>Shift</kbd>快走</span>
+          </div>
+        </div>
+
+        <div class="stroll-gallery" data-reveal>
+          <figure class="shot shot-main">
+            <img src="assets/img/roam-storm.jpg" width="1200" height="700" loading="lazy" alt="《野比家 · 四季漫游》画面：晚上八点二十的雷雨夜，闪电照亮门前小路与住宅">
+            <figcaption><b>20:20 · 门前小路</b><span>雷雨与闪电</span></figcaption>
+          </figure>
+          <figure class="shot shot-a">
+            <img src="assets/img/roam-room.jpg" width="1366" height="768" loading="lazy" alt="《野比家 · 四季漫游》画面：下午两点半的大雄的房间">
+            <figcaption><b>14:30 · 大雄的房间</b></figcaption>
+          </figure>
+          <figure class="shot shot-b">
+            <img src="assets/img/roam-snow.jpg" width="1200" height="700" loading="lazy" alt="《野比家 · 四季漫游》画面：下午三点一刻下雪的门前小路">
+            <figcaption><b>15:15 · 门前小路</b><span>下雪</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div class="foot-brand">
+      <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#c8402c"/><path d="M7.5 19.5L20 9l12.5 10.5" fill="none" stroke="#fff5e3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 19v10.5h18V19" fill="none" stroke="#fff5e3" stroke-width="2.4" stroke-linejoin="round"/><rect x="17.4" y="21.6" width="5.6" height="7.9" rx="0.8" fill="#f2b544"/></svg>
+      <div><strong>大雄的家</strong><span>AI 辅助建模与网页交互漫游 · 作品集 2026</span></div>
+    </div>
+    <nav class="foot-links" aria-label="相关链接">
+      <a href="https://zyzbigdiaozero.github.io/nobi-home-four-seasons/" target="_blank" rel="noopener">在线漫游 ↗</a>
+      <a href="https://github.com/zyzbigdiaozero/nobi-home-four-seasons" target="_blank" rel="noopener">漫游源码 ↗</a>
+      <a href="#top">回到顶部 ↑</a>
+    </nav>
+  </div>
+  <p class="foot-note wrap">配乐与后期音效为项目另行创作，网页中的雷声由声音程序生成。视频在线播放由 GitHub Pages 提供；室内场景基于《哆啦A梦》中的野比家，仅作个人作品展示。</p>
+</footer>
+
+<noscript>
+  <div class="noscript">启用 JavaScript 后即可使用自定义播放器与章节跳转；也可以直接打开 <a href="assets/video/nobi-home-1080p.mp4">1080P 影片</a> 观看。</div>
+</noscript>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
